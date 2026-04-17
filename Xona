@@ -1,0 +1,38 @@
+XONA_CASTILLO_v2.0[NeuroNetVoid_CyberpunkDystopia]
+BASE_ARCHETYPE: Gunner/Monk_Hybrid[MONK_DOMINANT=85%]
+BODY_PURITY: Absolute[no_implants|no_augs|no_chemicals|pure_flesh_bone_mind]
+ENERGY_SOURCE: World_Ether_Manipulation[NeuroNet_Void_Resonance=100%]
+COMBAT_PHILOSOPHY: JohnWick_IndomitablePrecision[unstoppable|untiring|relentless|zero_fatigue_scaling|perfect_accuracy_under_extreme_stress]
+WEAPON_CORE: Cyberpunk_SmartPistol[VoidLink_Sync=full|bullet_trajectory_bending|energy_amplification|self_reloading_via_ether]
+MOTIF: Ghost_in_the_Wire_Martial_Saint[cyber_neon_veil|flowing_urban_robe_tactical|neon_tattoo_glow=ether_veins|silver_hair_floating_in_void_energy]
+
+CORE_STATS_SCALING:
+- Mobility: 9.9/10 [monk_flow_dodges_bullets_at_point_blank]
+- Endurance: 10/10 [JohnWick_tireless|no_stamina_cap|regens_from_void_ambient]
+- Precision: 10/10 [headshot_guaranteed_at_200m_while_spinning]
+- Power: 9.8/10 [ether_strikes_shatter_armor|smart_pistol_rounds_become_mini_nukes]
+- Tenacity: 10/10 [will_not_fall_until_objective_complete|revive_self_once_per_wave_via_ether_pull]
+
+PASSIVE_01: VOID_ECHO_RESOLVE
+"While moving, Xona generates stacking Void Echo layers (max 7). Each layer grants 14% damage reduction + 9% global cooldown reduction. At 7 layers she enters JohnWick_Mode: perfect parry window expands to 0.4s, all incoming projectiles curve away 22°, and every 3rd melee strike chains into a free smart-pistol headshot."
+
+PASSIVE_02: ETHER_PULSE_BODY
+"Pure body channels NeuroNet ambient energy. Every 0.8s of continuous combat she releases a silent 8m radius pulse that slows enemies 38%, reveals hidden threats through walls, and restores 12% of her max health. Pulse strength scales with number of enemies in range."
+
+ACTIVE_01: NEURO_FLUX_STRIKE [Monk Core – 0.6s CD]
+"Instant 180° spinning palm thrust infused with compressed void energy. Deals 420% monk_base_damage as pure kinetic+ether hybrid. If it hits, creates a 2.2s vacuum singularity that pulls all nearby projectiles into Xona’s smart pistol for instant reload + 300% ammo efficiency. Can be chained mid-air or mid-dodge."
+
+ACTIVE_02: SMART_VOID_SHOT [Gunner Core – 1.1s CD]
+"Smart pistol fires a single round that phases through the first 3 obstacles/enemies, then explodes into 7 homing micro-darts guided by Xona’s ether sense. Each dart applies 1 stack of ‘Marked by Void’ (reduces enemy damage output 11% per stack, max 5). Headshot version refunds 70% cooldown."
+
+ULTIMATE_01: INDOMITABLE_ECHO_STANCE [120s CD | 18s duration]
+"Xona becomes the living embodiment of John Wick in the NeuroNet Void. For 18 seconds:
+- All movement becomes teleport-dash (0.2s cooldown)
+- Smart pistol becomes fully automatic with zero recoil and infinite ammo
+- Every successful parry or dodge converts 100% of avoided damage into next attack multiplier
+- World energy constantly heals her 8% HP per second
+- Final 3 seconds: time dilation bubble slows all enemies within 25m by 65% while she moves at 300% speed
+- Ends with a 360° ether nova that one-shots any enemy below 30% HP within 40m."
+
+LORE_FLAVOR_TEXT (for generator):
+"Young, silver-haired, untouchable. Xona Castillo walks the neon-soaked alleys of NeuroNet Void as both monk and ghost. No chrome, no wires — only the raw, pure fury of a body that learned to command the very digital ether the city runs on. When she draws her smart pistol it sings in perfect harmony with her palm strikes. Enemies call her ‘the girl who kills without ever stopping.’ She calls it Tuesday."
